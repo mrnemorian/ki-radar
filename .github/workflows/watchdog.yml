@@ -3,8 +3,8 @@
 name: Waechter
 
 on:
-  schedule:
-    - cron: "15 8 * * *"   # 09:15 MEZ / 10:15 MESZ – Morgenlauf startet 07:00
+  # schedule:   # abgeschaltet 2027-01-01
+    # - cron: "15 8 * * *"   # 09:15 MEZ / 10:15 MESZ – Morgenlauf startet 07:00
   workflow_dispatch:
     inputs:
       test:
